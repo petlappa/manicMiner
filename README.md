@@ -8,6 +8,8 @@ Miner Willy kerää neljä avainta ja pääsee ylähyllyn portista ulos. Ilma lo
 
 Riippuvuuksia ei ole. Avaa `index.html` selaimessa.
 
+Julkaisu Renderissä on **Static Site**: ei palvelinta, ei buildia. Tiedosto `render.yaml` määrittää sen. GitHub-repon voi pitää yksityisenä; pelin osoite on silti julkinen `*.onrender.com`.
+
 Jos haluat tarjoilla sivun paikalliselta palvelimelta:
 
 ```bash
