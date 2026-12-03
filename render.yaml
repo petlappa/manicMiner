@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: manic-miner
+    runtime: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
