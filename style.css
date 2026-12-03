@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #07060d;
+  color: #f3e6c8;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  padding:
+    env(safe-area-inset-top)
+    env(safe-area-inset-right)
+    env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+
+#screen {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #000;
+  box-shadow:
+    0 0 0 4px #24180f,
+    0 18px 50px rgba(0, 0, 0, 0.45);
+}
+
+#pad {
+  width: min(560px, 100%);
+  display: flex;
+  gap: 10px;
+  padding: 0 12px 8px;
+}
+
+#pad[hidden] { display: none !important; }
+
+#pad button {
+  flex: 1;
+  height: 76px;
+  border: 3px solid #8a6840;
+  border-bottom-width: 7px;
+  border-radius: 14px;
+  background: #2c2218;
+  color: #f0d090;
+  font: 800 18px/1 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#pad button:active,
+#pad button.held {
+  transform: translateY(2px);
+  border-bottom-width: 3px;
+  background: #3d3122;
+}
+
+#btn-jump {
+  flex: 1.25;
+  background: #4a3010;
+  color: #ffe7a3;
+  border-color: #c09040;
+}
