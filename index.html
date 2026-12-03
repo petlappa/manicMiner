@@ -4,17 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#07060d">
-  <title>Manic Miner — Kristallikuilu</title>
+  <title>Manic Miner</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="bar">
+    <div class="cavern-nav" role="group" aria-label="Luolan valinta">
+      <button type="button" class="btn-level" data-level="0" aria-current="true">LUOLA 1</button>
+      <button type="button" class="btn-level" data-level="1">LUOLA 2</button>
+    </div>
+    <button type="button" id="btn-sound" aria-pressed="false" aria-label="Äänet päällä">ÄÄNET</button>
+  </div>
   <div id="screen">
     <canvas id="game" width="320" height="220"></canvas>
   </div>
   <div id="pad" hidden>
     <button type="button" id="btn-left" aria-label="Vasen">◀</button>
     <button type="button" id="btn-right" aria-label="Oikea">▶</button>
-    <button type="button" id="btn-jump" aria-label="Hyppää">HYPPI</button>
+    <button type="button" id="btn-jump" aria-label="Hyppää">HYPPÄÄ</button>
   </div>
   <script src="game.js"></script>
 </body>

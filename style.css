@@ -26,6 +26,58 @@ body {
     env(safe-area-inset-left);
 }
 
+#bar {
+  width: min(960px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0 0;
+}
+
+.cavern-nav {
+  display: flex;
+  gap: 8px;
+}
+
+#bar button {
+  height: 36px;
+  padding: 0 13px;
+  border: 3px solid #6e5638;
+  border-bottom-width: 6px;
+  border-radius: 10px;
+  background: #231b14;
+  color: #d6c39c;
+  font: 800 13px/1 system-ui, sans-serif;
+  letter-spacing: 0.05em;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+}
+
+#bar button:active {
+  transform: translateY(2px);
+  border-bottom-width: 3px;
+}
+
+#bar .btn-level[aria-current="true"] {
+  background: #3d2c18;
+  color: #ffe7a3;
+  border-color: #c09040;
+}
+
+#btn-sound {
+  background: #2c2218;
+  color: #ffe7a3;
+  border-color: #8a6840;
+}
+
+#btn-sound[aria-pressed="true"] {
+  background: #1a1612;
+  color: #8a8070;
+  border-color: #4a4034;
+}
+
 #screen {
   flex: 1;
   width: 100%;
